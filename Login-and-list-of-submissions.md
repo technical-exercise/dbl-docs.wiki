@@ -4,11 +4,17 @@
 
 The *Login* url is <http://oha6tgqbqokenklv.onion/#/login>
 
-After login, the [list of submissions
-table](http://oha6tgqbqokenklv.onion/#/receiver/tips) is available by
-clicking on the *Submissions* link.
+After login, the *list of submissions table* is available by clicking on
+the *Submissions* link.
 
-# List of submissions
+# Submission detail screen
+
+![](login.gif)
+
+A submission's *detail screen* is accessed by clicking on the
+corresponding row on the list of submissions table.
+
+# List of submissions table
 
 ![](list-of-submissions.png)
 
