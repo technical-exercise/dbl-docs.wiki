@@ -14,6 +14,8 @@ the *Submissions* link.
 A submission's *detail screen* is accessed by clicking on the
 corresponding row on the list of submissions table.
 
+See [file:Submission-detail-screen.org](Submission-detail-screen.org)
+
 # List of submissions table
 
 ![](list-of-submissions.png)
