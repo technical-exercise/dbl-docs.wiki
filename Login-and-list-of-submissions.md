@@ -39,15 +39,11 @@ The columns of the *list of submissions* table include the following:
     Recipients may manually set a submission's status to *Open* or
     *Closed*.
 
-6.  The time and date when whistleblower sent the submission (6 and 7
-    are a bit awkward)
+6.  When the whistleblower sent the submission.
 
-7.  The time and date for the last update to the submission by
-    whistleblower or recipient (6 and 7 are a bit awkward)
+7.  When the submission was last updated.
 
-8.  The submission's expiration time and date. By default this is set to
-    2 weeks after the submission date. If needed, recipients can
-    postpone a submission's expiration date.
+8.  The submission's expiration date.
 
 9.  Indicates whether or not the whistleblower has seen the latest
     update to the submission.
