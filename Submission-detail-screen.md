@@ -13,3 +13,7 @@
 # Set status on submission
 
 ![](set-status.gif)
+
+# Add comments to submission
+
+![](comment.gif)
