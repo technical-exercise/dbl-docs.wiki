@@ -1,0 +1,52 @@
+# Login
+
+![](login.gif)
+
+The *Login* url is <http://oha6tgqbqokenklv.onion/#/login>
+
+After login, the [list of submissions
+table](http://oha6tgqbqokenklv.onion/#/receiver/tips) is available by
+clicking on the *Submissions* link.
+
+# List of submissions
+
+![](list-of-submissions.png)
+
+The columns of the *list of submissions* table include the following:
+
+1.  Select submission for bulk actions, ie. deletion or postponement of
+    expiration date.
+
+2.  Export submission. A zip file containing the submission's materials
+    will be made available for download.
+
+3.  The context chosen by whistleblower when making the submission.
+
+4.  Submissions may be tagged with labels if it helps filtering or
+    management.
+
+5.  Submissions are automatically set to *New* when sent by
+    whistleblowers. Submissions may be manually set to *Open* or
+    *Closed*. (Is this accurate?)
+
+6.  The time and date when whistleblower sent the submission (6 and 7
+    are a bit awkward)
+
+7.  The time and date for the last update to the submission by
+    whistleblower or recipient (6 and 7 are a bit awkward)
+
+8.  The submission's expiration time and date. By default this is set to
+    2 weeks after the submission date. If needed, recipients can
+    postpone a submission's expiration date.
+
+9.  Indicates whether or not the whistleblower has seen the latest
+    update to the submission.
+
+10. The number of documents that the whistleblower has sent.
+
+11. The number of messages that recipients and whistleblowers have
+    exchanged.
+
+# Export submission
+
+![](export-submission.gif)
