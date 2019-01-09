@@ -25,11 +25,13 @@ The columns of the *list of submissions* table include the following:
 
 2.  Export submission. A zip file containing the submission's materials
     will be made available for download.
+    
+    See *Export submission*
 
 3.  The context chosen by whistleblower when making the submission.
 
 4.  Submissions may be tagged with text labels.
-
+    
     See [Set label on
     submission](Submission-detail-screen.org::*Set%20label%20on%20submission)
 
