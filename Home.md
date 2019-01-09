@@ -1,6 +1,6 @@
 # GlobaLeaks administration
 
-[Login and List of submissions](login-and-list-of-submissions)
+[Login and List of submissions](Login-and-list-of-submissions)
 
 [Submission detail screen](submission-detail-screen)
 
