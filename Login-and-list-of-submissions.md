@@ -30,14 +30,7 @@ The columns of the *list of submissions* table include the following:
 
 4.  Submissions may be tagged with text labels.
 
-5.  A submission is automatically set to *New* when sent by the
-    whistleblower.
-    
-    A submission is automatically set to *Open* when the the first
-    recipient views it.
-    
-    Recipients may manually set a submission's status to *Open* or
-    *Closed*.
+5.  A submission's status. One of *New*, *Open*, *Closed*.
 
 6.  When the whistleblower sent the submission.
 
