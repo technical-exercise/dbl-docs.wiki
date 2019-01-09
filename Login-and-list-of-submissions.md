@@ -51,7 +51,7 @@ The columns of the *list of submissions* table include the following:
 10. The number of documents that the whistleblower has sent.
 
 11. The number of messages that recipients and whistleblowers have
-    exchanged.
+    exchanged. (Is this accurate?)
 
 # Export submission
 
