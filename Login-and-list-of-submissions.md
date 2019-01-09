@@ -9,7 +9,7 @@ the *Submissions* link.
 
 # Submission detail screen
 
-![](login.gif)
+![](submission-detail-screen.gif)
 
 A submission's *detail screen* is accessed by clicking on the
 corresponding row on the list of submissions table.
