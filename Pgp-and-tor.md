@@ -1,7 +1,7 @@
 # Encrypted email with PGP
 
-The Enigmail plugin may be used for encryption on the Thunderbird email
-client.
+The [Enigmail](https://www.enigmail.net/index.php/en/) plugin may be
+used for encryption on the Thunderbird email client.
 
 There are many resources for getting started with Enigmail, for example:
 
@@ -9,12 +9,11 @@ There are many resources for getting started with Enigmail, for example:
 
   - <https://ssd.eff.org/en/module/how-use-pgp-windows>
 
-We point out a few elements of the Enigmail interface that we have found
-useful:
+Public keys are exchanged among a group of people who want to
+communicate via encrypted email.
 
-When reading email, Enigmail tells you if it's encrypted.
-
-When writing email, Enigmail tells you if it's encrypted.
+You give your public key to your colleagues, and reciprocally they give
+you their public key. *Enigmail* may be used for these exchanges:
 
 Send your key to your colleagues.
 
