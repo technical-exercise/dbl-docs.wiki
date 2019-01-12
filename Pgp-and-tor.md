@@ -21,15 +21,19 @@ Import the the key that one of your colleagues has sent you.
 
 # Tor installation (Mac OSX)
 
+*Tor* installation is relatively straightforward. We point you to the
+Tor project's documentation:
+<https://www.torproject.org/projects/torbrowser.html.en>
+
+## Tor installation (Mac OSX)
+
 1.  Download the package
 
 2.  Double click the *dmg* file
 
 3.  Drag the Tor browser to your computer
 
-See: <https://www.torproject.org/projects/torbrowser.html.en>
-
-# Tor installation (Windows)
+## Tor installation (Windows)
 
 1.  Download the package
 
