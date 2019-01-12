@@ -1,12 +1,9 @@
 # Encrypted email with PGP
 
-You will exchange public keys with the people you want to communicate
-via encrypted email. Your colleagues will have received your public key,
-and reciprocally you need to fetch your colleagues' public keys.
+The Enigmail plugin may be used for encryption on the Thunderbird email
+client.
 
-A good option for encrytped email is the Enigmail plugin for
-Thunderbird. On the internet, there are numerous resources that can help
-you get started with Enigmail, for example:
+There are many resources for getting started with Enigmail, for example:
 
   - <https://securityinabox.org/en/guide/thunderbird/windows/>
 
