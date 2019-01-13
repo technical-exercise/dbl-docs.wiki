@@ -23,11 +23,14 @@ recipients.
 
 8.  Click the *checkbox* next to the *This field is mandatory* label.
 
-9.  Click submit.
+9.  Click *Submit*.
 
-10. Make a note the *key code* for your submission.
+10. Make a note the *key code* for your submission. In the example, the
+    code is *1451 6683 8706 3608*.
 
 # Whistleblower makes a comment on their submission
+
+![](whistleblower-comment.gif)
 
 1.  Open <http://oha6tgqbqokenklv.onion/> on Tor.
 
