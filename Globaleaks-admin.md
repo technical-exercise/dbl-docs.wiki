@@ -2,7 +2,9 @@ In this tutorial, a submission will be made on the platform and a couple
 of messages will be exchanged between the whistleblower and the
 recipients.
 
-# Whistleblower
+# Whistleblower makes a submission
+
+![](upload-documents.gif)
 
 1.  Open <http://oha6tgqbqokenklv.onion/> on Tor.
 
@@ -25,19 +27,26 @@ recipients.
 
 10. Make a note the *key code* for your submission.
 
-11. Open <http://oha6tgqbqokenklv.onion/> on Tor.
+# Whistleblower makes a comment on their submission
 
-# Key code
+1.  Open <http://oha6tgqbqokenklv.onion/> on Tor.
 
-The *key code* is a 16-digit number that allows whistleblowers to login
-on the GlobaLeaks, and to follow up on their submission if they so
-desire.
+2.  Enter your submission's *key code* on the upper right login field
 
-Whistleblowers need the *key code* to make use of the GlobaLeaks
-commenting system that allows for the exchange of messages between
-whistleblowers and recipients.
+3.  Click *Login*
 
-It's totally up to the whistleblowers to initiate these processes after
-their submissions.
+4.  Write something on the *Comments* field
 
-# Communicating with a whistleblower
+5.  Click *Send*
+
+# Recipient sends a message to whistleblower
+
+1.  Open <http://oha6tgqbqokenklv.onion/#/login> on Tor.
+
+2.  Enter your login credentials and click *Log in*.
+
+3.  Locate the submission that was created during this tutorial.
+
+4.  Write something on the *Comments* field.
+
+5.  Click *Send*.
