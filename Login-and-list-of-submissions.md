@@ -14,7 +14,7 @@ the *Submissions* link.
 A submission's *detail screen* is accessed by clicking on the
 corresponding row on the list of submissions table.
 
-See [file:Submission-detail-screen.org](Submission-detail-screen.org)
+See [file:Submission-detail-screen](Submission-detail-screen)
 
 # List of submissions table
 
@@ -35,7 +35,7 @@ The columns of the *list of submissions* table include the following:
 4.  Submissions may be tagged with text labels.
     
     See [Set label on
-    submission](Submission-detail-screen.org::*Set%20label%20on%20submission)
+    submission](Submission-detail-screen::*Set%20label%20on%20submission)
 
 5.  A submission's status. One of *New*, *Open*, *Closed*.
 
