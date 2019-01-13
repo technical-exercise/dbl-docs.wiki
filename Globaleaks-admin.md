@@ -34,15 +34,18 @@ recipients.
 
 1.  Open <http://oha6tgqbqokenklv.onion/> on Tor.
 
-2.  Enter your submission's *key code* on the upper right login field
+2.  Enter your submission's *key code* on the upper right login field.
+    In the example, the code is *1451 6683 8706 3608*.
 
-3.  Click *Login*
+3.  Click *Login*.
 
-4.  Write something on the *Comments* field
+4.  Write something on the *Comments* field.
 
-5.  Click *Send*
+5.  Click *Send*.
 
 # Recipient sends a message to whistleblower
+
+![](contact-whistleblower.gif)
 
 1.  Open <http://oha6tgqbqokenklv.onion/#/login> on Tor.
 
