@@ -19,6 +19,8 @@ you their public key. *Enigmail* may be used for these exchanges:
 
 Send your key to your colleagues.
 
+![](import-public-key.gif)
+
 Import the key that one of your colleagues has sent you.
 
 # Tor installation
