@@ -51,8 +51,10 @@ recipients.
 
 2.  Enter your login credentials and click *Log in*.
 
-3.  Locate the submission that was created during this tutorial.
+3.  Click *Submissions*.
 
-4.  Write something on the *Comments* field.
+4.  Locate the submission that was created during this tutorial.
 
-5.  Click *Send*.
+5.  Write something on the *Comments* field.
+
+6.  Click *Send*.
