@@ -43,3 +43,21 @@ follows:
 5.  Click *Finish*
 
 6.  Click *Connect*
+
+# Isn't JavaScript unsafe?
+
+GlobaLeaks requires JavaScript. A whistleblowing platform like DBL
+that's powered by GlobaLeaks can't be accessed if users have disabled
+JavaScript on the Tor browser.
+
+JavaScript is a tool, and as such isn't inherently a threat. Although
+there are many problematic uses of JavaScript that endanger people's
+anonymity, Tor developers have made the deliberate decision of having
+JavaScript enabled by default on their browser. You can read more about
+their rationale here:
+<https://www.torproject.org/docs/faq.html.en#TBBJavaScriptEnabled>
+
+GlobaLeaks has been independently audited by a number of security
+experts. These reports are extensive and go way beyond issues with
+JavaScript. No system is 100%, but GlobaLeaks has put a lot of energy to
+safeguard the anonymity of whistleblowers.
