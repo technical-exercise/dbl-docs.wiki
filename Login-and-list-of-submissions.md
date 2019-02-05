@@ -28,7 +28,7 @@ The columns of the *list of submissions* table include the following:
 2.  Export submission. A zip file containing the submission's materials
     will be made available for download.
     
-    See *Export submission*
+    See [Export submission](Login-and-list-of-submissions#export-submission)
 
 3.  The context chosen by whistleblower when making the submission.
 
