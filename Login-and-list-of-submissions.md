@@ -28,14 +28,13 @@ The columns of the *list of submissions* table include the following:
 2.  Export submission. A zip file containing the submission's materials
     will be made available for download.
     
-    See [Export submission](Login-and-list-of-submissions#export-submission)
+    See: [Export submission](Login-and-list-of-submissions#export-submission)
 
 3.  The context chosen by whistleblower when making the submission.
 
 4.  Submissions may be tagged with text labels.
     
-    See [Set label on
-    submission](Submission-detail-screen::*Set%20label%20on%20submission)
+    See: [Set label on submission](Submission-detail-screen#set-label-on-submission)
 
 5.  A submission's status. One of *New*, *Open*, *Closed*.
 
@@ -51,7 +50,7 @@ The columns of the *list of submissions* table include the following:
 10. The number of documents that the whistleblower has sent.
 
 11. The number of messages that recipients and whistleblowers have
-    exchanged. (Is this accurate?)
+    exchanged.
 
 # Export submission
 
