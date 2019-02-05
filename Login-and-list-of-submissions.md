@@ -4,17 +4,16 @@
 
 The *Login* url is <http://oha6tgqbqokenklv.onion/#/login>
 
-After login, the *list of submissions table* is available by clicking on
-the *Submissions* link.
+After login, the [list of submissions
+table](Login-and-list-of-submissions#list-of-submissions-table) is available by
+clicking on the *Submissions* link.
 
 # Submission detail screen
 
 ![](submission-detail-screen.gif)
 
-A submission's *detail screen* is accessed by clicking on the
-corresponding row on the list of submissions table.
-
-See: [Submission-detail-screen](Submission-detail-screen)
+A submission's [detail screen](Submission-detail-screen) is accessed by
+clicking on the corresponding row on the list of submissions table.
 
 # List of submissions table
 
@@ -25,10 +24,9 @@ The columns of the *list of submissions* table include the following:
 1.  Select submission for bulk actions, ie. deletion or postponement of
     expiration date.
 
-2.  Export submission. A zip file containing the submission's materials
-    will be made available for download.
-    
-    See: [Export submission](Login-and-list-of-submissions#export-submission)
+2.  [Export submission](Login-and-list-of-submissions#export-submission). A zip
+    file containing the submission's materials will be made available for
+    download.
 
 3.  The context chosen by whistleblower when making the submission.
 
