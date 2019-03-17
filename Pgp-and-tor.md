@@ -15,11 +15,7 @@ communicate via encrypted email.
 You give your public key to your colleagues, and reciprocally they give
 you their public key. *Enigmail* may be used for these exchanges:
 
-![](send-public-key.gif)
-
 Send your key to your colleagues.
-
-![](import-public-key.gif)
 
 Import the key that one of your colleagues has sent you.
 
